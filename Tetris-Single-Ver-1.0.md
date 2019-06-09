@@ -1,15 +1,18 @@
 Welcome to the Tetris wiki!
 
 
-download link 
+# download link 
 
-for Windows
+***
+
+
+## for Windows
 
 http://naver.me/5fTwwQpV
 
 
 
-for Mac
+## for Mac
 
 http://naver.me/GtPWWDBH
 
