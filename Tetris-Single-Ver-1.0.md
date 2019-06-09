@@ -4,10 +4,15 @@ Welcome to the Tetris wiki!
 download link 
 
 for Windows
+
 http://naver.me/5fTwwQpV
 
 
 
 for Mac
-http://naver.me/GtPWWDBH위 링크 다운로드 후 압축을 풀고 실행하면 보안 메세지가 뜨면서 실행이 안될 것입니다.
+
+http://naver.me/GtPWWDBH
+
+위 링크 다운로드 후 압축을 풀고 실행하면 보안 메세지가 뜨면서 실행이 안될 것입니다.
+
 apple메뉴 -> 시스템 환경설정 -> 보인 및 개인정보 보호-> 일반 에서 아래쪽 확인없이 열기 선택을 하시면 실행이 됩니다.
