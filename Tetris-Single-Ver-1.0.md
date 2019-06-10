@@ -28,7 +28,7 @@ http://naver.me/5fTwwQpV
 
 
 
-## for Mac
+## for Mac (비밀번호 : 1234)
 
 http://naver.me/GtPWWDBH
 
